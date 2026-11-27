@@ -36,9 +36,8 @@
   ],
   "env": {
     "APP_ENV": "production",
-    "APP_DEBUG": "true",
-    "APP_URL": "https://zizo-aura.vercel.app",
-    "APP_KEY": "base64:4z8HFIKItnIjE/dO3tOARyVh34exBajykG+aPQEDnZQ=",
+    "APP_DEBUG": "false",
+    "APP_URL": "https://www.zizoaura.store",
     "APP_STORAGE": "/tmp/storage",
     "VIEW_COMPILED_PATH": "/tmp/storage/framework/views",
     "APP_CONFIG_CACHE": "/tmp/config.php",
@@ -48,13 +47,11 @@
     "APP_EVENTS_CACHE": "/tmp/events.php",
     "CACHE_STORE": "array",
     "CACHE_DRIVER": "array",
-    "SESSION_DRIVER": "database",
+    "SESSION_DRIVER": "cookie",
     "LOG_CHANNEL": "stderr",
     "APP_MAINTENANCE_DRIVER": "file",
     "APP_MAINTENANCE_STORE": "array",
     "DB_CONNECTION": "pgsql",
-    "DATABASE_URL": "postgresql://neondb_owner:npg_mytqdzT3sn2f@ep-rough-snow-aezarrgy-pooler.c-2.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require",
-    "DB_SSLMODE": "require",
-    "ADMIN_PASSWORD": "zizoaura2025!"
+    "DB_SSLMODE": "require"
   }
 }
